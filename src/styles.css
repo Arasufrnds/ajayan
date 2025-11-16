@@ -1,1 +1,122 @@
 /* You can add global styles to this file, and also import other style files */
+/* @import 'ngx-owl-carousel-o/lib/styles/scss/owl.carousel';
+@import 'ngx-owl-carousel-o/lib/styles/scss/owl.theme.default'; */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff;
+    color:#111;
+}
+.d-flex{
+    display: flex;
+}
+.gap{
+    gap: 15px;
+}
+.align-center{
+    align-items: center;
+}
+.justify-center{
+    display: flex !important;
+    justify-content: center !important;
+}
+.justify-end{
+    display: flex;
+    justify-content: end;
+}
+.space-between{
+    justify-content: space-between;
+}
+.space-round{
+    display: flex;
+    justify-content: space-around !important;
+}
+
+.btn-lg{
+    padding: 15px 40px;
+    font-size: 16px;
+    border: none;
+    background: #DB4444;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 3px;   
+}
+.text-danger{
+    color: #DB4444;   
+}
+.bg-danger{
+    background: #DB4444;   
+} 
+.mt-5{
+    margin-top: 50px;
+}
+.mt-4{
+    margin-top: 40px;
+}
+.mt-3{
+    margin-top: 30px;
+}
+.mt-2{
+    margin-top: 20px;
+}
+.mt-1{
+    margin-top: 10px;
+}
+.mb-5{
+    margin-bottom: 50px;
+} 
+.mb-4{
+    margin-bottom: 40px;
+}
+.mb-3{
+    margin-bottom: 30px;
+}
+.btn-circle{    
+    border-radius: 50% !important;    
+    font-size: 18px !important;
+    cursor: pointer !important; 
+    padding: 5px !important;
+    border: none !important;
+    padding: 6px 8px!important;
+    margin-top: 2px !important;
+}
+.bg-secondary{
+    background: #F5F5F5;
+}
+.bg-paper{
+    background: #fff;
+}
+.text-paper{
+    color: #fff;
+}
+.bg-green{
+    background: #00FF66;
+    width: 45% !important;
+}
+.text-green{
+    color:#00FF66;
+}
+.align-self-end{    
+    align-self: self-end;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 5%;
+}
+
+.active {  
+  border-bottom: 2px solid #8c9091;
+}
+@media only screen and (max-width: 768px) {
+    .btn-lg {
+    padding: 8px 10px;
+    font-size: 14px;
+}
+}
+
+
